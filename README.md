@@ -1,15 +1,9 @@
-# SSH Log Analyzer (Python 3, no installs)
-Parses auth logs, flags brute-force IPs and writes `report.html` with charts and ready-to-paste firewall rules.
-**Special:** it turns raw logs into a security report you could hand to a team.
-## Run
-Needs Python 3.8+. `python3 analyzer.py --demo` then open `report.html`.
-Real logs: `python3 analyzer.py /var/log/auth.log --threshold 10`
 # Python SSH Log Analyzer
 
 ## Overview
 A cybersecurity tool that analyzes SSH authentication logs,
 identifies suspicious login attempts, and generates an HTML
-security report.
+security report with charts and recommended firewall rules.
 
 ## Features
 - SSH authentication log analysis
@@ -72,6 +66,7 @@ Results are based on simulated authentication logs.
 
 ## Security Note
 Review recommended firewall rules before applying them.
+This tool does not automatically modify firewall configurations.
 
 ## Author
 Robin Singh
